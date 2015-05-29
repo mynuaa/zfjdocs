@@ -1,0 +1,77 @@
+{
+	"button":[
+		{
+			"name":"纸飞机",
+			"sub_button":[
+				{
+					"type":"view",
+					"name":"论坛注册",
+					"url":"http://my.nuaa.edu.cn/member.php?mod=imnew"
+				},
+				{
+					"type":"click",
+					"name":"绑定纸飞机",
+					"key":"bind"
+				},
+				{
+					"type":"click",
+					"name":"WiFi密码",
+					"key":"wifi_pass"
+				},
+				{
+					"type":"scancode_waitmsg",
+					"name":"万能扫码",
+					"key":"scan_code"
+				}
+			]
+		},
+		{
+			"name":"电脑维修",
+			"sub_button":[
+				{
+					"type":"click",
+					"name":"马上预约",
+					"key":"s2_1"
+				},
+				{
+					"type":"click",
+					"name":"我的预约",
+					"key":"s2_2"
+				},
+				{
+					"type":"click",
+					"name":"取消预约",
+					"key":"s2_3"
+				}
+			]
+		},
+		{
+			"name":"关于我们",
+			"sub_button":[
+				{
+					"type":"click",
+					"name":"意见箱",
+					"key":"feedback"
+				},
+				{
+					"type":"click",
+					"name":"提问",
+					"key":"question"
+				},
+				{
+					"type":"click",
+					"name":"使用帮助",
+					"key":"help"
+				}
+			]
+		}
+	]
+}
+
+APPID: wx6e3b7dddcab9a525
+APPSECRET: e60a1c28db8d7a80f7d40f09d11b47d6
+
+DJ49fZ9Cv3SHULY5tGk8mvmvnCeYVHub8QJdB9OFY0k9g0NaOi_LMPg7EWVW4-wvwYznLL9Fah3dET7VZbQKoW3LFNgH_Oy7YeIyYKu8bKo
+
+gh_b205f6c09f8e
+otnn3jviv3_IVXttydoCcc4ZZ-nE
