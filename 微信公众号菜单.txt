@@ -4,14 +4,9 @@
 			"name":"纸飞机",
 			"sub_button":[
 				{
-					"type":"view",
-					"name":"论坛注册",
-					"url":"http://my.nuaa.edu.cn/member.php?mod=imnew"
-				},
-				{
 					"type":"click",
-					"name":"绑定纸飞机",
-					"key":"bind"
+					"name":"访问论坛",
+					"key":"login"
 				},
 				{
 					"type":"click",
@@ -68,10 +63,8 @@
 	]
 }
 
-APPID: wx6e3b7dddcab9a525
-APPSECRET: e60a1c28db8d7a80f7d40f09d11b47d6
+OPENID: gh_27a4dc76bbc0
+APPID: wxa04c7656484a07d2
+APPSECRET: 66fe85f09de7ce2fac6d11e075886686
 
-DJ49fZ9Cv3SHULY5tGk8mvmvnCeYVHub8QJdB9OFY0k9g0NaOi_LMPg7EWVW4-wvwYznLL9Fah3dET7VZbQKoW3LFNgH_Oy7YeIyYKu8bKo
-
-gh_b205f6c09f8e
-otnn3jviv3_IVXttydoCcc4ZZ-nE
+P-WI4J6C3toilKDNClLPe21xbxZAO7tZR86jbAPieqAOVsmsJwGNWdndXqjHIGvKPIP32HjztNYtD0SK9T1RKZVC2Y2MYL1w2VuyAMu4w-Y
