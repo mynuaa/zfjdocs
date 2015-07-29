@@ -4,14 +4,19 @@
 			"name":"纸飞机",
 			"sub_button":[
 				{
-					"type":"click",
-					"name":"访问论坛",
-					"key":"login"
+					"type":"view",
+					"name":"纸飞机论坛",
+					"url":"http://my.nuaa.edu.cn/"
 				},
 				{
-					"type":"click",
-					"name":"WiFi密码",
-					"key":"wifi_pass"
+					"type":"view",
+					"name":"南航Mall",
+					"url":"http://my.nuaa.edu.cn/mall/"
+				},
+				{
+					"type":"view",
+					"name":"新生手册",
+					"url":"http://my.nuaa.edu.cn/freshman/"
 				},
 				{
 					"type":"scancode_waitmsg",
@@ -45,13 +50,8 @@
 			"sub_button":[
 				{
 					"type":"click",
-					"name":"意见箱",
-					"key":"feedback"
-				},
-				{
-					"type":"click",
-					"name":"提问",
-					"key":"question"
+					"name":"客服系统",
+					"key":"ticket"
 				},
 				{
 					"type":"click",
@@ -67,4 +67,4 @@ OPENID: gh_27a4dc76bbc0
 APPID: wxa04c7656484a07d2
 APPSECRET: 66fe85f09de7ce2fac6d11e075886686
 
-P-WI4J6C3toilKDNClLPe21xbxZAO7tZR86jbAPieqAOVsmsJwGNWdndXqjHIGvKPIP32HjztNYtD0SK9T1RKZVC2Y2MYL1w2VuyAMu4w-Y
+8-Paih68CvcZZgwHLBxd3ZHVPQFSNiQ7Qrt8J4texAGOrsQquhgh1oFsSqvZG9ZbjyosipTAVukSUuYIPZoxG9s1Ztc1LbHQHNxNot-eVFw
