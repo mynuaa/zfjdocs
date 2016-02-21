@@ -14,14 +14,14 @@
 					"url":"http://my.nuaa.edu.cn/mall/"
 				},
 				{
-					"type":"view",
-					"name":"新生手册",
-					"url":"http://my.nuaa.edu.cn/freshman/"
-				},
-				{
 					"type":"scancode_waitmsg",
 					"name":"万能扫码",
 					"key":"scan_code"
+				},
+				{
+					"type":"view",
+					"name":"办公系统",
+					"url":"http://my.nuaa.edu.cn/office/"
 				}
 			]
 		},
@@ -46,17 +46,17 @@
 			]
 		},
 		{
-			"name":"关于我们",
+			"name":"近期活动",
 			"sub_button":[
 				{
-					"type":"click",
-					"name":"客服系统",
-					"key":"ticket"
+					"type":"view",
+					"name":"Minecraft大赛报名",
+					"url":"http://my.nuaa.edu.cn/office/web/form_mc_join.php"
 				},
 				{
-					"type":"click",
-					"name":"使用帮助",
-					"key":"help"
+					"type":"view",
+					"name":"版主招新",
+					"url":"http://my.nuaa.edu.cn/office/web/form_joinforum.php"
 				}
 			]
 		}
@@ -67,5 +67,3 @@ OPENID: gh_27a4dc76bbc0
 MY: oW0MZt-tLpd-n296SbbnkQZBRmeI
 APPID: wxa04c7656484a07d2
 APPSECRET: 66fe85f09de7ce2fac6d11e075886686
-
-8-Paih68CvcZZgwHLBxd3ZHVPQFSNiQ7Qrt8J4texAGOrsQquhgh1oFsSqvZG9ZbjyosipTAVukSUuYIPZoxG9s1Ztc1LbHQHNxNot-eVFw
