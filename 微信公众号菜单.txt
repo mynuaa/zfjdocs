@@ -1,66 +1,66 @@
 {
-	"button":[
-		{
-			"name":"纸飞机",
-			"sub_button":[
-				{
-					"type":"view",
-					"name":"纸飞机论坛",
-					"url":"http://my.nuaa.edu.cn/"
-				},
-				{
-					"type":"view",
-					"name":"南航Mall",
-					"url":"http://my.nuaa.edu.cn/mall/"
-				},
-				{
-					"type":"scancode_waitmsg",
-					"name":"万能扫码",
-					"key":"scan_code"
-				},
-				{
-					"type":"view",
-					"name":"办公系统",
-					"url":"http://my.nuaa.edu.cn/office/"
-				}
-			]
-		},
-		{
-			"name":"电脑维修",
-			"sub_button":[
-				{
-					"type":"click",
-					"name":"马上预约",
-					"key":"s2_1"
-				},
-				{
-					"type":"click",
-					"name":"我的预约",
-					"key":"s2_2"
-				},
-				{
-					"type":"click",
-					"name":"取消预约",
-					"key":"s2_3"
-				}
-			]
-		},
-		{
-			"name":"近期活动",
-			"sub_button":[
-				{
-					"type":"view",
-					"name":"Minecraft大赛报名",
-					"url":"http://my.nuaa.edu.cn/office/web/form_mc_join.php"
-				},
-				{
-					"type":"view",
-					"name":"版主招新",
-					"url":"http://my.nuaa.edu.cn/office/web/form_joinforum.php"
-				}
-			]
-		}
-	]
+    "button": [
+        {
+            "name": "纸飞机",
+            "sub_button": [
+                {
+                    "type": "view",
+                    "name": "APP下载",
+                    "url": "http://s.youzu.com/0dWK"
+                },
+                {
+                    "type": "view",
+                    "name": "纸飞机论坛",
+                    "url": "http://my.nuaa.edu.cn/"
+                },
+                {
+                    "type": "view",
+                    "name": "南航Mall",
+                    "url": "http://my.nuaa.edu.cn/mall/"
+                },
+                {
+                    "type": "scancode_waitmsg",
+                    "name": "万能扫码",
+                    "key": "scan_code"
+                },
+                {
+                    "type": "view",
+                    "name": "办公系统",
+                    "url": "http://my.nuaa.edu.cn/office/"
+                }
+            ]
+        },
+        {
+            "name": "电脑维修",
+            "sub_button": [
+                {
+                    "type": "click",
+                    "name": "马上预约",
+                    "key": "s2_1"
+                },
+                {
+                    "type": "click",
+                    "name": "我的预约",
+                    "key": "s2_2"
+                },
+                {
+                    "type": "click",
+                    "name": "取消预约",
+                    "key": "s2_3"
+                }
+            ]
+        },
+        {
+            "name": "近期活动",
+            "sub_button": [
+                {
+                    "type": "view",
+                    "name": "版主招新",
+                    "url": "http://my.nuaa.edu.cn/office/web/form_joinforum.php"
+                }
+            ]
+        }
+    ]
 }
 
 OPENID: gh_27a4dc76bbc0
