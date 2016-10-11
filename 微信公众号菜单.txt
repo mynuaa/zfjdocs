@@ -6,12 +6,7 @@
                 {
                     "type": "view",
                     "name": "APP下载",
-                    "url": "http://s.youzu.com/0dWK"
-                },
-                {
-                    "type": "view",
-                    "name": "纸飞机论坛",
-                    "url": "http://my.nuaa.edu.cn/"
+                    "url": "http://my.nuaa.edu.cn/app/download"
                 },
                 {
                     "type": "view",
@@ -19,40 +14,50 @@
                     "url": "http://my.nuaa.edu.cn/mall/"
                 },
                 {
-                    "type": "scancode_waitmsg",
-                    "name": "万能扫码",
-                    "key": "scan_code"
-                },
-                {
                     "type": "view",
                     "name": "办公系统",
                     "url": "http://my.nuaa.edu.cn/office/"
+                },
+                {
+                    "type": "scancode_waitmsg",
+                    "name": "万能扫码",
+                    "key": "scan_code"
                 }
             ]
         },
         {
-            "name": "电脑维修",
+            "name": "预约服务",
             "sub_button": [
                 {
-                    "type": "click",
-                    "name": "马上预约",
-                    "key": "s2_1"
+                    "type": "view",
+                    "name": "维修预约",
+                    "url": "http://my.nuaa.edu.cn/office/web/repair_order_new.php"
                 },
                 {
-                    "type": "click",
-                    "name": "我的预约",
-                    "key": "s2_2"
+                    "type": "view",
+                    "name": "维修预约记录",
+                    "url": "http://my.nuaa.edu.cn/office/web/repair_order_show.php"
                 },
                 {
-                    "type": "click",
-                    "name": "取消预约",
-                    "key": "s2_3"
+                    "type": "view",
+                    "name": "物资预约",
+                    "url": "http://my.nuaa.edu.cn/office/web/material_order_new.php"
+                },
+                {
+                    "type": "view",
+                    "name": "物资预约记录",
+                    "url": "http://my.nuaa.edu.cn/office/web/material_order_show.php"
                 }
             ]
         },
         {
             "name": "近期活动",
             "sub_button": [
+                {
+                    "type": "view",
+                    "name": "南航建筑师",
+                    "url": "http://mp.weixin.qq.com/s?__biz=MzA3MTg4NjE3MQ==mid=2650722072idx=1sn=9e17287cd432d5c3c939a8ce1974cb25scene=0#wechat_redirect"
+                },
                 {
                     "type": "view",
                     "name": "版主招新",
